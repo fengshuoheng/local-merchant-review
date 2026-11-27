@@ -1,0 +1,21 @@
+target/
+*.class
+*.jar
+*.war
+
+*.iml
+.idea/
+.vscode/
+*.ipr
+*.iws
+
+.env
+*.log
+logs/
+.DS_Store
+
+# 本地图片上传目录
+imgs/
+
+src/main/resources/application-local.yaml
+

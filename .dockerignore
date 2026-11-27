@@ -1,0 +1,11 @@
+target/
+.git/
+.idea/
+.vscode/
+*.iml
+*.log
+.env
+README.md
+
+src/main/resources/application-local.yaml
+
